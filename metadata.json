@@ -1,0 +1,8 @@
+{
+  "name": "Jorwin Tech Solution - final project 12-01-2026",
+  "description": "Enterprise-grade corporate website for Jorwin Tech Solution Pvt. Ltd., featuring digital transformation services, AI assistants, and professional consulting.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
